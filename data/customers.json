@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Jhon",
+        "age": 27,
+        "gender": "male",
+        "isMarried": false,
+        "subscription": {
+            "type": "yearly",
+            "renewalDate": {
+                "day": 23,
+                "month": "March",
+                "year": 2026
+            }
+        }
+    },
+    {
+        "name": "Deo",
+        "age": 35,
+        "gender": "male",
+        "isMarried": true,
+        "subscription": {
+            "type": "monthly",
+            "renewalDate": {
+                "day": 13,
+                "month": "September",
+                "year": 2026
+            }
+        }
+    },
+    {
+        "name": "Angela",
+        "age": 29,
+        "gender": "female",
+        "isMarried": false,
+        "subscription": {
+            "type": "yearly",
+            "renewalDate": {
+                "day": 19,
+                "month": "January",
+                "year": 2026
+            }
+        }
+    },
+    {
+        "name": "Stella",
+        "age": 32,
+        "gender": "female",
+        "isMarried": true,
+        "subscription": {
+            "type": "monthly",
+            "renewalDate": {
+                "day": 9,
+                "month": "August",
+                "year": 2026
+            }
+        }
+    },
+    {
+        "name": "Sandra",
+        "age": 24,
+        "gender": "female",
+        "isMarried": false,
+        "subscription": {
+            "type": "monthly",
+            "renewalDate": {
+                "day": 27,
+                "month": "May",
+                "year": 2026
+            }
+        }
+    }
+]
