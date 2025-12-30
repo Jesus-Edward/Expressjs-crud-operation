@@ -1,5 +1,6 @@
 const express = require('express');
 const moviesController = require('./../controllers/moviesController');
+const authController = require('./../controllers/authController');
 
 const router = express.Router();
 
@@ -10,14 +11,14 @@ router.route('/get-movies-stats').get(moviesController.getMovieStats);
 router.route('/get-movies-genres/:genre').get(moviesController.getMoviiesByGenres);
 
 router.route('/')
-    .get(moviesController.getAllMovies)
+    .get(authController.protect, moviesController.getAllMovies)
     .post(moviesController.createMovie)
 
 
 router.route('/:id')
     .get(moviesController.getMovie)
     .patch(moviesController.updateMovie)
-    .delete(moviesController.deleteMovie)
+    .delete(authController.protect, authController.restrict('admin'), moviesController.deleteMovie)
 
 
 module.exports = router;

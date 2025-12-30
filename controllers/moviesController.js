@@ -168,4 +168,4 @@ exports.getMoviiesByGenres = asyncErrorHandler(async (req, res, next) => {
         movies
     })
 
-})
+});

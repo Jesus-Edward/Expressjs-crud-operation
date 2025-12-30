@@ -22,21 +22,6 @@ mongoose.connect(process.env.CONN_STR, {
     console.log(error);
 })
 
-
-
-// const testMovie = new Movie({
-//     name: "Instersteller",
-//     description: "Action packed movie starring Bruce Willis in the trilling adventure",
-//     duration: 139,
-//     ratings: 4.5
-// });
-
-// testMovie.save().then((doc) => {
-//     console.log(doc)
-// }).catch((err) => {
-//     console.log("Error occured" + err);
-// });
-
 const port = process.env.PORT || 3000;
 
 const server = app.listen(port, () => {
